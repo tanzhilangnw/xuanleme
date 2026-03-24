@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Linear Dark Mode: 极简黑底生产力质感 */
+  --background: #0A0A0C;
+  --foreground: #E2E8F0;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* 默认隐藏滚动条的同时保持可用（移动端体验更干净） */
+html,
+body {
+  height: 100%;
+}
+
